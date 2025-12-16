@@ -7,9 +7,14 @@ public class Ejercicio02 {
 	public static void main(String[] args) {
 		Scanner reader= new Scanner(System.in);
 		
-		double notas[][];
-		notas= new double[4][5];
 		
+		boolean esMenor;
+		boolean esMayor;
+		
+		double notas[][];
+		notas= new double[6][17];
+		
+		//Para preguntar las notas de cada alummno
 		for(int i=1; i<=4;i++) {
 			System.out.println("Introduzca sus notas, Alumno "+i);
 			for(int j=1;j<=5;j++) {
@@ -17,6 +22,14 @@ public class Ejercicio02 {
 				notas[i][j]=reader.nextDouble();
 			}
 		}
+		
+		for(int i=0;i<4;i++) {
+			for(int j=1;j<=5;j++) {
+				
+			}
+		}
+		
+		reader.close();
 	}
 
 }
